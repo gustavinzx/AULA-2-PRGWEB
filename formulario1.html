@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Potência</title>
+
+    <!-- Bootstrap primeiro -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Seu CSS depois do Bootstrap -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body class="d-flex justify-content-center align-items-center vh-100">
+
+    <div class="card text-center" style="width: 22rem;">
+        
+        <img src="Imagens/rapaz-fazendo-matematica-com-abaco_1308-31022.avif" 
+             class="card-img-top img-fluid"
+             style="max-width: 200px; margin: 0 auto;"
+             alt="Imagem matemática">
+
+        <div class="card-body"> 
+            <h5 class="card-title">Calculando Potência de um Número</h5>
+
+            <form id="numeroForm">
+                <div class="mb-3">
+                    <label for="numero" class="form-label">Digite um número:</label>
+                    <input type="number" id="numero" name="numero" 
+                           class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="operacao" class="form-label">Escolha a operação:</label>
+                    <select id="operacao" class="form-select" required>
+                        <option value="">Selecione...</option>
+                        <option value="quadrado">Calcular Quadrado</option>
+                        <option value="cubo">Calcular Cubo</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-success">
+                    Calcular
+                </button>
+            </form>
+
+            <p class="card-text mt-3" id="resultado"></p>
+
+            <a href="#" class="btn btn-primary mt-2">Voltar</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
